@@ -1,1 +1,27 @@
-Welcome to the aether-campus wiki!
+Aether Campus keeps the places a UAMS site talks about: facilities, buildings and their parking. It adds the `facilities` collection's blueprints to a Statamic site, works out each facility's effective address and parking from the structure around it, and offers two interfaces so other add-ons can read those answers without knowing how they are found. It is written for site builders who author facilities and for developers who read them from another add-on.
+
+This wiki holds the documentation: a walkthrough, guides by task, the reference and troubleshooting. The [README](https://github.com/UAMS-Web/aether-campus#readme) keeps the overview, the requirements and installation.
+
+## Getting started
+
+*   [Installation (README)](https://github.com/UAMS-Web/aether-campus#installation): add the package to a Statamic install.
+*   [Walkthrough](Walkthrough): enter a building and a wing, and see the wing take its building's address.
+
+## Guides
+
+*   [Giving a building parking](Giving-a-building-parking): link a building to a parking facility, and override what a wing inherits.
+*   [Reading facility values from another add-on](Reading-facility-values-from-another-add-on): resolve an address or parking through the published interfaces.
+
+## Troubleshooting
+
+*   [Troubleshooting](Troubleshooting): one entry per symptom, with its cause and fix.
+
+## Reference
+
+*   [Computed values](Computed-values): every value the add-on computes on a facility.
+*   [Blueprints](Blueprints): the five facility blueprints and the fields that drive inheritance.
+*   [Interfaces](Interfaces): the two interfaces other add-ons read.
+
+## Project
+
+*   [Project](Project): where the add-on is developed and how to report a problem.
